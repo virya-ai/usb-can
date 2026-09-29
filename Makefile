@@ -1,6 +1,7 @@
-CC=gcc
+canusb:canusb.c
+	gcc canusb.c -o canusb
 
-default: canusb
+.PHONY:clean
+clean:
+	-rm canusb
 
-canusb: canusb.c
-	$(CC) $< -o $@
