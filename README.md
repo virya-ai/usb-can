@@ -18,6 +18,10 @@ And the whole thing is actually a USB to serial converter, for which Linux will 
 ```
 $ gcc canusb.c -o canusb
 ```
+
+In a colcon workspace (Virya's Sensors_ws) it builds as the ROS package `usb_can`
+(`package.xml` + `CMakeLists.txt`, ament_cmake) and installs as
+`lib/usb_can/canusb`; run it with `ros2 run usb_can canusb -d /dev/ttyUSB0 -s 500000`.
 ## Usage
 
 ```
